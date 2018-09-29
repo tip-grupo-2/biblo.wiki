@@ -1,4 +1,4 @@
-# Biblo: bilbioteca popular
+# Biblo: biblioteca popular
 
 ![Biblo](https://i.imgur.com/Igmp0pc.png)
 
