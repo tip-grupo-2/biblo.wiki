@@ -15,20 +15,19 @@
 
 ## Arquitectura
 ![Arquitectura de rails](https://adrianmejia.com/images/rails_arch.png)
-Esta aplicacion utiliza la arquitectura de Ruby on Rails, la cual aplica el patron MVC (Model-View-Controller), siendo Model la logica de negocio, View el diseño visual, y Controller lo que maneja el flujo de la aplicacion.
+Esta aplicación utiliza la arquitectura de Ruby on Rails, la cual aplica el patrón MVC (Model-View-Controller), siendo Model la lógica de negocio, View el diseño visual, y Controller lo que maneja el flujo de la aplicación.
 
 **Model**
 
-La capa de Modelo(Model) contiene la logica de la aplicacion, y las reglas para manipular los datos. En Ruby on Rails, los modelos son utilizados para la interaccion con sus correspondientes elementos en la base de datos. Estos representan la informacion en la base, y aplican las validaciones necesarias.
+La capa de Modelo(Model) contiene la lógica de la aplicación, y las reglas para manipular los datos. En Ruby on Rails, los modelos son utilizados para la interacción con sus correspondientes elementos en la base de datos. Estos representan la información en la base, y aplican las validaciones necesarias.
 
 **View**
 
-La capa de Vistas(Views) es el front-end de la aplicacion, representando la interfaz de usuario. En Ruby on rails, las vistas son archivos HTML con codigo Ruby embebido. Este codigo es simple, y es unicamente utilizado para mostrar datos al usuario. 
-Las vistas pueden ser creadas en varios formatos, incluyendo HTML, PDF, XML, RSS, y mas.
+La capa de Vistas(Views) es el front-end de la aplicación, representando la interfaz de usuario. En Ruby on rails, las vistas son archivos HTML con código Ruby embebido. Este código es simple, y es únicamente utilizado para mostrar datos al usuario. Las vistas pueden ser creadas en varios formatos, incluyendo HTML, PDF, XML, RSS, y mas.
 
 **Controller**
 
-Los Controladores(Controllers) interactuan con la capa de Modelo y Vista. Las peticiones que llegan de los exploradores web son procesadas por los Controladores, los cuales toman los datos de los modelos y se los pasan a las vistas para que los presenten.
+Los Controladores(Controllers) interactúan con la capa de Modelo y Vista. Las peticiones que llegan de los exploradores web son procesadas por los Controladores, los cuales toman los datos de los modelos y se los pasan a las vistas para que los presenten.
 
 **Componentes**
 
@@ -43,4 +42,4 @@ Los Controladores(Controllers) interactuan con la capa de Modelo y Vista. Las pe
    * Active Support
    * Railties
 
-**Para mas informacion** sobre la arquitectura visitar la pagina oficial de [Ruby on Rails](https://guides.rubyonrails.org/v3.2/getting_started.html#the-mvc-architecture)
+**Para mas información** sobre la arquitectura visitar la pagina oficial de [Ruby on Rails](https://guides.rubyonrails.org/v3.2/getting_started.html#the-mvc-architecture)
